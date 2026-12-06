@@ -1,5 +1,7 @@
 <?php
 
+declare(strict_types=1);
+
 use App\Models\User;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
@@ -23,4 +25,4 @@ Route::get('/', function () {
     ]);
 })->name('home');
 
-require __DIR__.'/settings.php';
+require __DIR__ . '/settings.php';
